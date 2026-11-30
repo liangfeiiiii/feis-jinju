@@ -6,7 +6,7 @@
 
 [![Agent Skill](https://img.shields.io/badge/AI-Agent%20Skill-1D1D1F)](SKILL.md)
 [![Patterns](https://img.shields.io/badge/已收录套路-1%20套持续更新-0071E3)](#已收录金句套路)
-[![Samples](https://img.shields.io/badge/金句样稿-7%20篇-2E7D32)](samples/01-drama-irony-cases.md)
+[![Samples](https://img.shields.io/badge/金句样稿-17%20篇-2E7D32)](samples/01-drama-irony-cases.md)
 [![License](https://img.shields.io/badge/License-MIT-FF8C00)](LICENSE)
 
 <br>
@@ -92,13 +92,13 @@ git clone https://github.com/liangfeiiiii/feis-copywriting.git
 
 | 编号 | 套路名称 | 适合插在文章哪里 | 规则文件 | 案例库 |
 |---|---|---|---|---|
-| **01** | **影视人物错位反差金句（`01-drama-irony`）** | 文章开头引子、中段引经据典类比、结尾收口段落、独立短文/图文卡片 | [01-drama-irony.md](styles/01-drama-irony.md) | [01-drama-irony-cases.md](samples/01-drama-irony-cases.md)（含基准样稿 + 6 篇成稿） |
+| **01** | **影视人物错位反差金句（`01-drama-irony`）** | 文章开头引子、中段引经据典类比、结尾收口段落、独立短文/图文卡片 | [01-drama-irony.md](styles/01-drama-irony.md) | [01-drama-irony-cases.md](samples/01-drama-irony-cases.md)（含基准样稿 + 16 篇成稿） |
 
 ---
 
 ## 输出效果示例
 
-以下为套路 01（`01-drama-irony`）的实测成稿节选，完整 7 篇案例（《天龙八部》《甄嬛传》《狂飙》《西游记》《人民的名义》《武林外传》《大话西游》）见 [samples/01-drama-irony-cases.md](samples/01-drama-irony-cases.md)：
+以下为套路 01（`01-drama-irony`）的实测成稿节选，完整 17 篇案例（涵盖《天龙八部》《甄嬛传》《狂飙》《西游记》《人民的名义》《武林外传》《大话西游》《亮剑》《琅琊榜》《知否》《漫长的季节》《让子弹飞》《父母爱情》《霸王别姬》《我不是药神》《红楼梦》《士兵突击》）见 [samples/01-drama-irony-cases.md](samples/01-drama-irony-cases.md)：
 
 > 看过《狂飙》的人，大概就会明白选择比努力更重：
 > 曹闯当了一辈子好警察，临退休却因为一个副局长的位子走了歪路，最后倒在了自己最看重的前途上；
@@ -131,7 +131,7 @@ feis-copywriting/
 ├── styles/                         # 独立金句套路模块（按编号持续扩充）
 │   └── 01-drama-irony.md           # 套路 01：影视人物错位反差金句
 ├── samples/                        # 基准样稿与实战金句库
-│   └── 01-drama-irony-cases.md     # 套路 01 案例集（含基准样稿 + 6 个影视剧灵感）
+│   └── 01-drama-irony-cases.md     # 套路 01 案例集（含基准样稿 + 16 个影视剧灵感）
 ├── README.md
 └── LICENSE
 ```
