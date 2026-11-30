@@ -45,7 +45,7 @@
 把下面这句话直接发给你的 AI Agent：
 
 ```text
-帮我克隆 https://github.com/liangfeiiiii/feis-copywriting.git 到本地，把根目录的 SKILL.md、styles/ 和 samples/ 安装配置成你的全局技能 feis-jinju。
+帮我克隆 https://github.com/liangfeiiiii/feis-jinju.git 到本地，把根目录的 SKILL.md、styles/ 和 samples/ 安装配置成你的全局技能 feis-jinju。
 ```
 
 ### 第二步：写文章缺看点时直接调用，或喂新金句扩充库
@@ -78,7 +78,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/liangfeiiiii/feis-copywriting.git
+git clone https://github.com/liangfeiiiii/feis-jinju.git
 ```
 
 然后把仓库里的 `SKILL.md`、`styles/`、`samples/` 复制到对应工具的全局技能目录（命名为 `feis-jinju`）：
@@ -126,7 +126,7 @@ git clone https://github.com/liangfeiiiii/feis-copywriting.git
 ## 项目结构
 
 ```text
-feis-copywriting/
+feis-jinju/
 ├── SKILL.md                        # 主技能入口（全局铁律、金句套路目录、调用与扩充流程）
 ├── styles/                         # 独立金句套路模块（按编号持续扩充）
 │   └── 01-drama-irony.md           # 套路 01：影视人物错位反差金句
